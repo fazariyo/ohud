@@ -94,6 +94,16 @@ export default function RootLayout({ children }) {
 }catch(e){}})();`,
           }}
         />
+        {/* Google Tag Manager (added 2026-12-02) */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MQVTD5P8');`,
+          }}
+        />
         {/* Meta Pixel (added 2026-10-21). Route-change PageViews: components/MetaPixel.js */}
         <script
           dangerouslySetInnerHTML={{
@@ -120,6 +130,15 @@ fbq('track', 'PageView');`,
         </noscript>
       </head>
       <body>
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-MQVTD5P8"
+            height="0"
+            width="0"
+            style={{ display: 'none', visibility: 'hidden' }}
+          />
+        </noscript>
         <div id="cur"></div>
         <div id="ring"></div>
         {children}
